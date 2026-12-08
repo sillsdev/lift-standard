@@ -32,6 +32,7 @@ LIFT has been designed to have a long life while being relatively easy to conver
 - **[LiftTools](https://software.sil.org/lifttools/)** — includes tools to:
   - Merge entries which are homographic  
   - Validate LIFT files to ensure compliance with the latest schema  
+- **[sil-lift](https://github.com/sillsdev/python-sil-lift)** — Python library and command-line tool to read, edit, validate, and sort LIFT 0.13 files without losing data.  
 
 ---
 
